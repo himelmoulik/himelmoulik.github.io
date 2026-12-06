@@ -154,13 +154,13 @@ html { scroll-behavior: smooth; }
   font-size: 22px; line-height: 1.25; margin: 30px 0 4px;
 }
 .content p { margin: 0 0 16px; }
-/* Links inside the text (lab, TERRA, WISER, BUET): same colour as the text,
-   a thin light underline; the underline turns crimson when pointed at */
-.content > p a, .news a {
-  color: inherit; text-decoration: underline; text-decoration-thickness: 1px;
+/* Links inside the text (lab, TERRA, WISER, BUET): look exactly like the text;
+   a faint underline appears only when someone points at them */
+.content > p a, .news a { color: inherit; text-decoration: none; }
+.content > p a:hover, .news a:hover {
+  text-decoration: underline; text-decoration-thickness: 1px;
   text-decoration-color: #C9C4BA; text-underline-offset: 3px;
 }
-.content > p a:hover, .news a:hover { text-decoration-color: var(--crimson); }
 
 /* Justified text (About me and News), with hyphenation so lines have no big gaps */
 .content > p, .news li > span:last-child { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
