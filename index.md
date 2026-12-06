@@ -63,7 +63,7 @@ flow in Bangladesh.
   <li><span class="date">Aug 2026</span><span>Joined the <b>WISER project</b> at UConn's <b>Eversource Energy Center</b> as a Graduate Research Assistant, and started as <b>Graduate Teaching Assistant</b> for Fluid Mechanics (ENVE 3120).</span></li>
   <li><span class="date">May 2026</span><span>Completed the <b>NSF Team TERRA</b> training.</span></li>
   <li><span class="date">2026</span><span>Two journal papers on Brahmaputra streamflow and machine learning published, in the <b><em>International Journal of Climatology</em></b> and the <b><em>Journal of Water and Climate Change</em></b>.</span></li>
-  <li><span class="date">Aug 2025</span><span>Started my Ph.D. in Environmental Engineering at the <b>University of Connecticut</b>, joined Dr. Guiling Wang's <b>Hydroclimatology and Biosphere-Atmosphere Interactions Lab</b>, and became an <b>NSF Team TERRA Fellow</b>.</span></li>
+  <li><span class="date">Aug 2025</span><span>Joined the <b>University of Connecticut</b> as an <b>NSF Team TERRA Fellow</b>, and started my Ph.D. in Environmental Engineering with Dr. Guiling Wang in her <b>Hydroclimatology and Biosphere-Atmosphere Interactions Lab</b>.</span></li>
   <li><span class="date">Mar 2025</span><span>Graduated with honors: B.Sc. in Water Resources Engineering, <b>Bangladesh University of Engineering &amp; Technology (BUET)</b>.</span></li>
   <li><span class="date">Dec 2024</span><span>Presented my undergraduate research on the Brahmaputra River Basin at the <b>AGU Annual Meeting 2024</b> (online poster).</span></li>
 </ul>
