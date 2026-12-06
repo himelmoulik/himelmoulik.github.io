@@ -71,7 +71,9 @@ flow in Bangladesh.
   <li><span class="date">Feb 2025</span><span>Co-author of an <b>ICWFM 2025</b> paper on rainfall-runoff modeling of the Teesta River Basin with an LSTM network.</span></li>
   <li><span class="date">Dec 2024</span><span>Presented my undergraduate research on the Brahmaputra River Basin at the <b>AGU Annual Meeting 2024</b>, Washington, D.C. (online poster).</span></li>
   <li><span class="date">Jul 2024</span><span>Internship at the <b>Bangladesh Water Development Board (BWDB)</b>, with the internship project <em>Environmental Flow Assessment of the Teesta River</em>.</span></li>
-  <li><span class="date">2024</span><span>Received the <b>RISE Internal Research Grant</b> from BUET for my undergraduate research.</span></li>
+  <li><span class="date">May 2024</span><span>Received the <b>RISE Internal Research Grant</b> from BUET for my undergraduate research.</span></li>
   <li><span class="date">Oct 2023</span><span>Presented my first-author paper at the <b>9th International Conference on Water and Flood Management (ICWFM 2023)</b>, Dhaka, on how an upstream bridge pier changes the flow at a downstream pier (Ansys Fluent).</span></li>
   <li><span class="date">Oct 2023</span><span>First-author paper at the <b>4th International Conference on Planning, Architecture and Civil Engineering (ICPACE 2023)</b>, RUET, Rajshahi, on soil erosion in Rangamati District before and after the 2017 landslides.</span></li>
+  <li><span class="date">Feb 2020</span><span>Started my B.Sc. in Water Resources Engineering at the <b>Bangladesh University of Engineering &amp; Technology (BUET)</b>.</span></li>
+  <li><span class="date">May 2019</span><span>Completed my Higher Secondary Certificate (HSC) at <b>Notre Dame College, Dhaka</b>.</span></li>
 </ul>
