@@ -13,5 +13,26 @@
     </div>
   </div>
 </footer>
+
+<!-- News box: make it exactly as tall as the first 10 news items; the rest scroll -->
+<script>
+  (function () {
+    var ul = document.querySelector('.news');
+    if (!ul) return;
+    var items = ul.children, SHOW = 10;
+    function fit() {
+      SHOW = window.innerWidth < 680 ? 5 : 10;   // phones: 5 items, computers: 10
+      if (items.length <= SHOW) { ul.style.maxHeight = 'none'; return; }
+      ul.style.maxHeight = (items[SHOW].offsetTop - items[0].offsetTop + 2) + 'px';
+    }
+    fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+    if (items.length > SHOW) {
+      var hint = document.createElement('p');
+      hint.className = 'news-hint';
+      hint.textContent = 'Scroll for earlier news';
+      ul.after(hint);
+    }
+  })();
+</script>
 </body>
 </html>

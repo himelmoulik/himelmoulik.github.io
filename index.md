@@ -63,7 +63,14 @@ flow in Bangladesh.
   <li><span class="date">Aug 2026</span><span>Joined the <b>WISER project</b> at UConn's <b>Eversource Energy Center</b> as a Graduate Research Assistant, and started as <b>Graduate Teaching Assistant</b> for Fluid Mechanics (ENVE 3120).</span></li>
   <li><span class="date">May 2026</span><span>Completed the <b>NSF Team TERRA</b> training.</span></li>
   <li><span class="date">2026</span><span>Two journal papers on Brahmaputra streamflow and machine learning published, in the <b><em>International Journal of Climatology</em></b> and the <b><em>Journal of Water and Climate Change</em></b>.</span></li>
+  <li><span class="date">Dec 2025</span><span>Co-author of an <b>AGU Annual Meeting 2025</b> (New Orleans) presentation on flood susceptibility in the Chittagong Hill Tracts, Bangladesh, using GIS-based AHP and multicriteria analysis.</span></li>
   <li><span class="date">Aug 2025</span><span>Began my Ph.D. in Environmental Engineering at the <b>University of Connecticut</b> as an <b>NSF Team TERRA Fellow</b>. Joined Dr. Guiling Wang's <b>Hydroclimatology and Biosphere-Atmosphere Interactions Lab</b> as a graduate student.</span></li>
   <li><span class="date">Mar 2025</span><span>Graduated with honors: B.Sc. in Water Resources Engineering, <b>Bangladesh University of Engineering &amp; Technology (BUET)</b>.</span></li>
-  <li><span class="date">Dec 2024</span><span>Presented my undergraduate research on the Brahmaputra River Basin at the <b>AGU Annual Meeting 2024</b> (online poster).</span></li>
+  <li><span class="date">Feb 2025</span><span>First-author paper at the <b>10th International Conference on Water and Flood Management (ICWFM 2025)</b>, Dhaka, on the future flow of the Teesta River Basin under CMIP6 climate projections.</span></li>
+  <li><span class="date">Feb 2025</span><span>Co-author of an <b>ICWFM 2025</b> paper on rainfall-runoff modeling of the Teesta River Basin with an LSTM network.</span></li>
+  <li><span class="date">Dec 2024</span><span>Presented my undergraduate research on the Brahmaputra River Basin at the <b>AGU Annual Meeting 2024</b>, Washington, D.C. (online poster).</span></li>
+  <li><span class="date">Jul 2024</span><span>Internship at the <b>Bangladesh Water Development Board (BWDB)</b>, with the internship project <em>Environmental Flow Assessment of the Teesta River</em>.</span></li>
+  <li><span class="date">2024</span><span>Received the <b>RISE Internal Research Grant</b> from BUET for my undergraduate research.</span></li>
+  <li><span class="date">Oct 2023</span><span>Presented my first-author paper at the <b>9th International Conference on Water and Flood Management (ICWFM 2023)</b>, Dhaka, on how an upstream bridge pier changes the flow at a downstream pier (Ansys Fluent).</span></li>
+  <li><span class="date">Oct 2023</span><span>First-author paper at the <b>4th International Conference on Planning, Architecture and Civil Engineering (ICPACE 2023)</b>, RUET, Rajshahi, on soil erosion in Rangamati District before and after the 2017 landslides.</span></li>
 </ul>
