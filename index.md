@@ -60,9 +60,10 @@ flow in Bangladesh.
 <ul class="news">
   <li><span class="date">Dec 2026</span><span>Oral presentation at the <b>AGU Annual Meeting 2026</b> (H23E-03) on compound heatwave–extreme precipitation events across the conterminous United States.</span></li>
   <li><span class="date">Dec 2026</span><span>Co-author of an <b>AGU Annual Meeting 2026</b> poster (A33H-09) on standalone and heatwave-compounded wind droughts.</span></li>
+  <li><span class="date">Sep 2026</span><span>Co-authored paper published in the <b><em>International Journal of Climatology</em></b>: Transformer-based deep learning for future streamflow and flood risk in the Brahmaputra River Basin.</span></li>
   <li><span class="date">Aug 2026</span><span>Joined the <b>WISER project</b> at UConn's <b>Eversource Energy Center</b> as a Graduate Research Assistant, and started as <b>Graduate Teaching Assistant</b> for Fluid Mechanics (ENVE 3120).</span></li>
   <li><span class="date">May 2026</span><span>Completed the <b>NSF Team TERRA</b> training.</span></li>
-  <li><span class="date">2026</span><span>Two journal papers on Brahmaputra streamflow and machine learning published, in the <b><em>International Journal of Climatology</em></b> and the <b><em>Journal of Water and Climate Change</em></b>.</span></li>
+  <li><span class="date">Feb 2026</span><span>Co-authored paper published in the <b><em>Journal of Water and Climate Change</em></b>: climate-driven streamflow and extreme flow projections in the Brahmaputra basin using machine learning.</span></li>
   <li><span class="date">Dec 2025</span><span>Co-author of an <b>AGU Annual Meeting 2025</b> (New Orleans) presentation on flood susceptibility in the Chittagong Hill Tracts, Bangladesh, using GIS-based AHP and multicriteria analysis.</span></li>
   <li><span class="date">Aug 2025</span><span>Began my Ph.D. in Environmental Engineering at the <b>University of Connecticut</b> as an <b>NSF Team TERRA Fellow</b>. Joined Dr. Guiling Wang's <b>Hydroclimatology and Biosphere-Atmosphere Interactions Lab</b> as a graduate student.</span></li>
   <li><span class="date">Mar 2025</span><span>Graduated with honors: B.Sc. in Water Resources Engineering, <b>Bangladesh University of Engineering &amp; Technology (BUET)</b>.</span></li>
