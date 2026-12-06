@@ -1,0 +1,17 @@
+# Site settings. GitHub Pages reads this file automatically.
+title: Himel Moulik
+description: Ph.D. student in Environmental Engineering at the University of Connecticut. Hydrologic and compound climate extremes.
+url: https://himelmoulik.github.io
+markdown: kramdown
+
+# Every page uses the same look (_layouts/default.html)
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Files that are not part of the website
+exclude:
+  - README.md
+  - HOW_TO_EDIT.md

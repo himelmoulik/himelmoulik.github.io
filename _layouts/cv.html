@@ -1,0 +1,79 @@
+{% include header.html %}
+
+<!-- ===== CV page: shows the CV on the page; Download is the second option.
+     The CV file itself is files/Himel_Moulik_CV.pdf (replace it to update). ===== -->
+<section class="cvhead">
+  <div class="wrap cvhead-inner">
+    <div>
+      <div class="kicker">Curriculum vitae</div>
+      <h1>Himel Moulik</h1>
+    </div>
+    <div class="buttons">
+      <a class="button primary" href="/files/Himel_Moulik_CV.pdf" download>Download PDF</a>
+      <a class="button outline" href="/files/Himel_Moulik_CV.pdf" target="_blank" rel="noopener">Open in new tab</a>
+      <a class="button outline" href="/">Back to home</a>
+    </div>
+  </div>
+</section>
+
+<main class="cvview">
+  <div id="cv-pages" class="cv-pages" aria-label="CV of Himel Moulik">
+    <p class="cv-loading">Loading the CV&hellip;</p>
+  </div>
+  <!-- If the viewer cannot run, the browser's own PDF viewer is used instead -->
+  <noscript><iframe class="cv-frame" src="/files/Himel_Moulik_CV.pdf" title="CV of Himel Moulik"></iframe></noscript>
+</main>
+
+<script src="/assets/js/pdfjs/pdf.min.js"></script>
+<script>
+(function () {
+  var url = '/files/Himel_Moulik_CV.pdf';
+  var box = document.getElementById('cv-pages');
+  function fallback() {
+    box.innerHTML = '<iframe class="cv-frame" src="' + url + '" title="CV of Himel Moulik"></iframe>';
+  }
+  if (!window.pdfjsLib) { fallback(); return; }
+  pdfjsLib.GlobalWorkerOptions.workerSrc = '/assets/js/pdfjs/pdf.worker.min.js';
+  pdfjsLib.getDocument(url).promise.then(function (pdf) {
+    box.innerHTML = '';
+    var chain = Promise.resolve();
+    for (var n = 1; n <= pdf.numPages; n++) {
+      (function (n) {
+        chain = chain.then(function () { return pdf.getPage(n); }).then(function (page) {
+          // sharp on high-resolution screens: draw at 2x the shown size
+          var shown = Math.min(box.clientWidth, 900);
+          var base = page.getViewport({ scale: 1 });
+          var vp = page.getViewport({ scale: (shown / base.width) * 2 });
+          var canvas = document.createElement('canvas');
+          canvas.width = vp.width; canvas.height = vp.height;
+          canvas.className = 'cv-page';
+          box.appendChild(canvas);
+          // clickable links (LinkedIn, Google Scholar, DOIs) on top of the page
+          var wrap = document.createElement('div');
+          wrap.className = 'cv-pagewrap';
+          box.replaceChild(wrap, canvas); wrap.appendChild(canvas);
+          return page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise
+            .then(function () { return page.getAnnotations(); })
+            .then(function (annots) {
+              annots.forEach(function (a) {
+                if (a.subtype !== 'Link' || !a.url) return;
+                var r = pdfjsLib.Util.normalizeRect(a.rect);
+                var link = document.createElement('a');
+                link.href = a.url; link.target = '_blank'; link.rel = 'noopener';
+                link.className = 'cv-link';
+                link.style.left = (r[0] / base.width * 100) + '%';
+                link.style.top = ((base.height - r[3]) / base.height * 100) + '%';
+                link.style.width = ((r[2] - r[0]) / base.width * 100) + '%';
+                link.style.height = ((r[3] - r[1]) / base.height * 100) + '%';
+                wrap.appendChild(link);
+              });
+            });
+        });
+      })(n);
+    }
+    return chain;
+  }).catch(fallback);
+})();
+</script>
+
+{% include footer.html %}

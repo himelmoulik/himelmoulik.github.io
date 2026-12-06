@@ -1,0 +1,29 @@
+{% include header.html %}
+
+<!-- ===== Cover: name, lab, intro, buttons and photo.
+     The small red label (kicker) comes from the top of index.md ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <div class="kicker">{{ page.kicker }}</div>
+      <h1>Himel Moulik</h1>
+      <p class="role">Hydroclimatology and Biosphere-Atmosphere Interactions Lab<br>
+         School of Civil &amp; Environmental Engineering, University of Connecticut, Storrs, CT</p>
+      <div class="buttons">
+        <a class="button primary" href="/cv/">View my CV</a>
+        <a class="button" href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
+        <a class="button" href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
+        <a class="button outline" href="mailto:himel.moulik@uconn.edu">Email</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="/assets/img/profile.jpg" alt="Photo of Himel Moulik">
+    </div>
+  </div>
+</section>
+
+<main class="wrap narrow content">
+{{ content }}
+</main>
+
+{% include footer.html %}
