@@ -31,15 +31,15 @@ My research focuses on compound climate extremes: how heatwaves and extreme
 precipitation occur together across the conterminous United States, which I study with
 the high-resolution CONUS404 reanalysis and hourly GHCNh weather station observations.
 
-I am also a Graduate Research Assistant on the **WISER** project at **UConn**'s Eversource
+I am also a Graduate Research Assistant on the [**WISER**](https://wiser-iucrc.com/) project at **UConn**'s Eversource
 Energy Center, where I study compound events of extreme heat and wind drought in major
 U.S. cities. This fall, I am a Graduate Teaching Assistant for Fluid Mechanics
 (ENVE 3120), running the laboratory sessions for 68 undergraduate students. In 2025–2026
-I was an **NSF Team TERRA** Fellow, working in an interdisciplinary team on drought, crop
+I was an [**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, working in an interdisciplinary team on drought, crop
 pests and the health risks of insecticide use.
 
-I hold a B.Sc. in Water Resources Engineering from the **Bangladesh University of
-Engineering & Technology (BUET)**, where I studied how climate change may affect river
+I hold a B.Sc. in Water Resources Engineering from the [**Bangladesh University of
+Engineering & Technology (BUET)**](https://www.buet.ac.bd/web/#/), where I studied how climate change may affect river
 flow in Bangladesh.
 
 <div class="cvbox">
@@ -62,12 +62,12 @@ flow in Bangladesh.
   <li><span class="date">Dec 2026</span><span>Oral presentation at the <b>AGU Annual Meeting 2026</b> (H23E-03) on compound heatwave–extreme precipitation events across the conterminous United States.</span></li>
   <li><span class="date">Dec 2026</span><span>Co-author of an <b>AGU Annual Meeting 2026</b> poster (A33H-09) on standalone and heatwave-compounded wind droughts.</span></li>
   <li><span class="date">Sep 2026</span><span>Co-authored paper published in the <b><em>International Journal of Climatology</em></b>: Transformer-based deep learning for future streamflow and flood risk in the Brahmaputra River Basin.</span></li>
-  <li><span class="date">Aug 2026</span><span>Joined the <b>WISER</b> project at <b>UConn</b>'s <b>Eversource Energy Center</b> as a Graduate Research Assistant, and started as <b>Graduate Teaching Assistant</b> for Fluid Mechanics (ENVE 3120).</span></li>
-  <li><span class="date">May 2026</span><span>Completed the <b>NSF Team TERRA</b> training.</span></li>
+  <li><span class="date">Aug 2026</span><span>Joined the <a href="https://wiser-iucrc.com/"><b>WISER</b></a> project at <b>UConn</b>'s <b>Eversource Energy Center</b> as a Graduate Research Assistant, and started as <b>Graduate Teaching Assistant</b> for Fluid Mechanics (ENVE 3120).</span></li>
+  <li><span class="date">May 2026</span><span>Completed the <a href="https://terra.biorisk.uconn.edu/"><b>NSF Team TERRA</b></a> training.</span></li>
   <li><span class="date">Feb 2026</span><span>Co-authored paper published in the <b><em>Journal of Water and Climate Change</em></b>: climate-driven streamflow and extreme flow projections in the Brahmaputra basin using machine learning.</span></li>
   <li><span class="date">Dec 2025</span><span>Co-author of an <b>AGU Annual Meeting 2025</b> (New Orleans) presentation on flood susceptibility in the Chittagong Hill Tracts, Bangladesh, using GIS-based AHP and multicriteria analysis.</span></li>
-  <li><span class="date">Aug 2025</span><span>Began my Ph.D. in Environmental Engineering at the <b>University of Connecticut</b> as an <b>NSF Team TERRA Fellow</b>. Joined Dr. Guiling Wang's <a href="https://hydroclimatology.uconn.edu/"><b>Hydroclimatology and Biosphere-Atmosphere Interactions Lab</b></a> as a graduate student.</span></li>
-  <li><span class="date">Mar 2025</span><span>Graduated with honors: B.Sc. in Water Resources Engineering, <b>Bangladesh University of Engineering &amp; Technology (BUET)</b>.</span></li>
+  <li><span class="date">Aug 2025</span><span>Began my Ph.D. in Environmental Engineering at the <b>University of Connecticut</b> as an <a href="https://terra.biorisk.uconn.edu/"><b>NSF Team TERRA</b></a> <b>Fellow</b>. Joined Dr. Guiling Wang's <a href="https://hydroclimatology.uconn.edu/"><b>Hydroclimatology and Biosphere-Atmosphere Interactions Lab</b></a> as a graduate student.</span></li>
+  <li><span class="date">Mar 2025</span><span>Graduated with honors: B.Sc. in Water Resources Engineering, <a href="https://www.buet.ac.bd/web/#/"><b>Bangladesh University of Engineering &amp; Technology (BUET)</b></a>.</span></li>
   <li><span class="date">Feb 2025</span><span>First-author paper at the <b>10th International Conference on Water and Flood Management (ICWFM 2025)</b>, Dhaka, on the future flow of the Teesta River Basin under CMIP6 climate projections.</span></li>
   <li><span class="date">Feb 2025</span><span>Co-author of an <b>ICWFM 2025</b> paper on rainfall-runoff modeling of the Teesta River Basin with an LSTM network.</span></li>
   <li><span class="date">Dec 2024</span><span>Presented my undergraduate research on the Brahmaputra River Basin at the <b>AGU Annual Meeting 2024</b>, Washington, D.C. (online poster).</span></li>
@@ -75,6 +75,6 @@ flow in Bangladesh.
   <li><span class="date">May 2024</span><span>Received the <b>RISE Internal Research Grant</b> from BUET for my undergraduate research.</span></li>
   <li><span class="date">Oct 2023</span><span>Presented my first-author paper at the <b>9th International Conference on Water and Flood Management (ICWFM 2023)</b>, Dhaka, on how an upstream bridge pier changes the flow at a downstream pier (Ansys Fluent).</span></li>
   <li><span class="date">Oct 2023</span><span>First-author paper at the <b>4th International Conference on Planning, Architecture and Civil Engineering (ICPACE 2023)</b>, RUET, Rajshahi, on soil erosion in Rangamati District before and after the 2017 landslides.</span></li>
-  <li><span class="date">Feb 2020</span><span>Started my B.Sc. in Water Resources Engineering at the <b>Bangladesh University of Engineering &amp; Technology (BUET)</b>.</span></li>
+  <li><span class="date">Feb 2020</span><span>Started my B.Sc. in Water Resources Engineering at the <a href="https://www.buet.ac.bd/web/#/"><b>Bangladesh University of Engineering &amp; Technology (BUET)</b></a>.</span></li>
   <li><span class="date">May 2019</span><span>Completed my Higher Secondary Certificate (HSC) at <b>Notre Dame College, Dhaka</b>.</span></li>
 </ul>
