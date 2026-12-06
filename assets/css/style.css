@@ -154,6 +154,8 @@ html { scroll-behavior: smooth; }
   font-size: 22px; line-height: 1.25; margin: 30px 0 4px;
 }
 .content p { margin: 0 0 16px; }
+/* Justified text (About me and News), with hyphenation so lines have no big gaps */
+.content > p, .news li > span:last-child { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .content ul, .content ol { padding-left: 22px; margin: 0 0 16px; }
 .content li { margin-bottom: 8px; }
 .content ul li::marker { color: var(--crimson); }
