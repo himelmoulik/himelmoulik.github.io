@@ -162,6 +162,10 @@ html { scroll-behavior: smooth; }
   text-decoration-color: #C9C4BA; text-underline-offset: 3px;
 }
 
+/* Links that SHOULD look like links (e.g. the CT Mirror article): blue */
+.news a.newslink { color: var(--blue); font-weight: 500; }
+.news a.newslink:hover { text-decoration: underline; text-decoration-color: var(--blue); }
+
 /* Justified text (About me and News), with hyphenation so lines have no big gaps */
 .content > p, .news li > span:last-child { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .content ul, .content ol { padding-left: 22px; margin: 0 0 16px; }
