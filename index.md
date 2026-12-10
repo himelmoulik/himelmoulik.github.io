@@ -31,10 +31,10 @@ My research focuses on compound climate extremes: how heatwaves and extreme
 precipitation occur together across the conterminous United States, which I study with
 the high-resolution CONUS404 reanalysis and hourly GHCNh weather station observations.
 
-I am also a Graduate Research Assistant on the [**WISER**](https://wiser-iucrc.com/) project at **UConn**'s Eversource
-Energy Center, where I study compound events of extreme heat and wind drought in major
-U.S. cities. This fall, I am a Graduate Teaching Assistant for Fluid Mechanics
-(ENVE 3120), running the laboratory sessions for 68 undergraduate students. In 2025–2026
+In Fall 2026, I was a Graduate Research Assistant on the [**WISER**](https://wiser-iucrc.com/) project at **UConn**'s
+Eversource Energy Center, where I studied compound events of extreme heat and wind drought
+in major U.S. cities, and a Graduate Teaching Assistant for Fluid Mechanics (ENVE 3120),
+running the laboratory sessions for 68 undergraduate students. In 2025–2026
 I was an [**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, working in an interdisciplinary team on drought, crop
 pests and the health risks of insecticide use.
 
