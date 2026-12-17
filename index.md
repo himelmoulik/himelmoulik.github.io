@@ -22,7 +22,7 @@ kicker: Ph.D. Student &middot; Environmental Engineering
 
 ## About me
 
-I am a second-year Ph.D. student in Environmental Engineering at the **University of
+Hi! I'm Himel Moulik, a second-year Ph.D. student in Environmental Engineering at the **University of
 Connecticut** (**UConn**) in Storrs, and a member of Dr. Guiling Wang's
 [**Hydroclimatology and Biosphere-Atmosphere Interactions Lab**](https://hydroclimatology.uconn.edu/)
 in the School of Civil & Environmental Engineering.
