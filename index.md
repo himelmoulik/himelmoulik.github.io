@@ -5,9 +5,11 @@ permalink: /
 kicker: Ph.D. Student &middot; Environmental Engineering
 ---
 
-<!-- ===== RESEARCH INTERESTS (shown first). Copy one <span> line to add one. ===== -->
-<section id="interests" class="interests">
-  <div class="kicker">Research interests</div>
+<!-- The Home page has three columns: Research interests | About me | News. -->
+
+<!-- ===== COLUMN 1: RESEARCH INTERESTS. Copy one <span> line to add one. ===== -->
+<section id="interests" class="panel interests">
+  <h2>Research interests</h2>
   <div class="chips">
     <span class="chip">Compound events</span>
     <span class="chip">Hydrological extremes</span>
@@ -17,8 +19,8 @@ kicker: Ph.D. Student &middot; Environmental Engineering
   </div>
 </section>
 
-<!-- ===== ABOUT ME. Plain text: change the words. Leave one empty line between paragraphs. ===== -->
-<a id="about"></a>
+<!-- ===== COLUMN 2: ABOUT ME. Plain text: change the words. Leave one empty line between paragraphs. ===== -->
+<section id="about" class="panel about" markdown="1">
 
 ## About me
 
@@ -42,23 +44,13 @@ I hold a B.Sc. in Water Resources Engineering from the [**Bangladesh University 
 Engineering & Technology (BUET)**](https://www.buet.ac.bd/web/#/), where I studied how climate change may affect river
 flow in Bangladesh.
 
-<div class="cvbox">
-  <div>
-    <div class="kicker">Curriculum vitae</div>
-  </div>
-  <div class="buttons">
-    <a class="button primary" href="/cv/">View my CV</a>
-    <a class="button outline" href="/files/Himel_Moulik_CV.pdf" download>Download PDF</a>
-  </div>
-</div>
+</section>
 
-<!-- ===== NEWS. Newest first. To add news, copy one <li> ... </li> line to the top.
+<!-- ===== COLUMN 3: NEWS. Newest first. To add news, copy one <li> ... </li> line to the top.
      <b>word</b> makes a word bold. ===== -->
-<a id="news"></a>
-
-## News
-
-<ul class="news">
+<section id="news" class="panel newspanel">
+  <h2>News</h2>
+<ul class="news" tabindex="0" aria-label="News, scroll for earlier items">
   <li><span class="date">Dec 2026</span><span>Presented an oral talk at the <b>AGU Annual Meeting 2026</b> (H23E-03) on compound heatwave–extreme precipitation events across the conterminous United States.</span></li>
   <li><span class="date">Dec 2026</span><span>Co-authored a poster at the <b>AGU Annual Meeting 2026</b> (A33H-09) on standalone and heatwave-compounded wind droughts.</span></li>
   <li><span class="date">Sep 2026</span><span>Co-authored a paper in the <b><em>International Journal of Climatology</em></b> on Transformer-based deep learning for future streamflow and flood risk in the Brahmaputra River Basin.</span></li>
@@ -79,3 +71,4 @@ flow in Bangladesh.
   <li><span class="date">Feb 2020</span><span>Started a B.Sc. in Water Resources Engineering at the <a href="https://www.buet.ac.bd/web/#/"><b>Bangladesh University of Engineering &amp; Technology (BUET)</b></a>.</span></li>
   <li><span class="date">May 2019</span><span>Completed the Higher Secondary Certificate (HSC) at <b>Notre Dame College, Dhaka</b>.</span></li>
 </ul>
+</section>

@@ -83,7 +83,6 @@ img { max-width: 100%; }
 .button.primary:hover { background: var(--ink); border-color: var(--ink); }
 
 /* research interests strip at the top of the page */
-.interests { padding: 6px 0 4px; }
 .interests .chip { border-color: var(--crimson); color: var(--crimson); font-weight: 500; }
 .interests .chip:first-child { background: var(--crimson); color: var(--white); }
 
@@ -160,8 +159,8 @@ html { scroll-behavior: smooth; }
 .content p { margin: 0 0 16px; }
 /* Links inside the text (lab, TERRA, WISER, BUET): look exactly like the text;
    a faint underline appears only when someone points at them */
-.content > p a, .news a { color: inherit; text-decoration: none; }
-.content > p a:hover, .news a:hover {
+.content p a, .news a { color: inherit; text-decoration: none; }
+.content p a:hover, .news a:hover {
   text-decoration: underline; text-decoration-thickness: 1px;
   text-decoration-color: #C9C4BA; text-underline-offset: 3px;
 }
@@ -171,7 +170,7 @@ html { scroll-behavior: smooth; }
 .news a.newslink:hover { text-decoration: underline; text-decoration-color: var(--blue); }
 
 /* Justified text (About me and News), with hyphenation so lines have no big gaps */
-.content > p, .news li > span:last-child { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.content p, .news li > span:last-child { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .content ul, .content ol { padding-left: 22px; margin: 0 0 16px; }
 .content li { margin-bottom: 8px; }
 .content ul li::marker { color: var(--crimson); }
@@ -272,13 +271,6 @@ html { scroll-behavior: smooth; }
 .content th { text-align: left; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--grey); border-bottom: 2px solid var(--ink); padding: 8px 14px 8px 0; }
 .content td { border-bottom: 1px solid var(--rule); padding: 10px 14px 10px 0; vertical-align: top; }
 
-/* ---------- footer ---------- */
-.footer { background: var(--ink); color: #cfcfcf; font-size: 14.5px; }
-.footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-top: 32px; padding-bottom: 32px; }
-.footer-name { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 20px; color: var(--white); }
-.footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
-.footer-links a { color: var(--white); font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-
 /* ---------- tablets ---------- */
 @media (max-width: 980px) {
   .hero-inner { grid-template-columns: 1fr 260px; gap: 40px; }
@@ -300,7 +292,7 @@ html { scroll-behavior: smooth; }
   .hero h1 { font-size: 40px; }
   /* phones: everything on the cover centred */
   .hero-text { text-align: center; }
-  .hero .kicker, .interests .kicker { justify-content: center; text-align: center; }
+  .hero .kicker { justify-content: center; text-align: center; }
   .hero .kicker::before { display: none; }
   .hero .role { margin-left: auto; margin-right: auto; }
   .buttons { justify-content: center; }
@@ -318,4 +310,77 @@ html { scroll-behavior: smooth; }
   .news li { grid-template-columns: 1fr; gap: 2px; }
   .content .meta { flex-wrap: wrap; }
   .content h2 { font-size: 26px; }
+}
+
+/* =====================================================================
+   ONE-SCREEN HOME PAGE (computers)
+   The whole page fits the window; only the News column scrolls.
+   Smaller windows and phones: the three parts stack and the page scrolls.
+   The same size rule is used in _includes/footer.html.
+   ===================================================================== */
+.panels { max-width: 880px; }
+.panel h2 { margin: 36px 0 16px; }
+#interests h2 { margin-top: 0; }
+@media (max-width: 999px), (max-height: 559px) {
+  .home .panels { padding-top: 28px; padding-bottom: 40px; }
+  .home #interests h2 { border-top: 0; padding-top: 0; }
+}
+
+/* black cover (left sidebar on computers, top part on phones): white text, crimson accents */
+.home .hero { background: var(--ink); border: 0; }
+.home .hero h1 { color: var(--white); }
+.home .hero .kicker { color: #D8CFC0; }
+.home .hero .role { color: #C9C4BA; }
+.home .hero-photo img { border-color: var(--paper); box-shadow: none; }
+.home .hero .button { background: transparent; border: 1px solid #8A857B; color: var(--white) !important; font-weight: 500; }
+.home .hero .button:hover { background: var(--paper); border-color: var(--paper); color: var(--ink) !important; }
+.home .hero .button.primary { background: var(--crimson); border-color: var(--crimson); font-weight: 700; }
+.home .hero .button.primary:hover { background: var(--paper); border-color: var(--paper); }
+
+@media (min-width: 1000px) and (min-height: 560px) {
+  /* left: photo, name, buttons, interests | middle: About me | right: News */
+  body.home {
+    height: 100vh; height: 100dvh; overflow: hidden;
+    display: grid; grid-template-columns: clamp(270px, 21vw, 400px) minmax(0, 1.25fr) minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr);
+    --pad: clamp(20px, 2.2vw, 44px);
+    --top: clamp(14px, 2.8vh, 34px);
+    --fs: clamp(13.5px, min(2.25vh, 1.12vw), 19px);
+  }
+  .home .topbar { grid-column: 1 / -1; position: static; }
+  .home .topbar .wrap { max-width: none; padding: 0 var(--pad); }
+  .home .topbar-inner { min-height: clamp(44px, 6.6vh, 62px); }
+
+  /* left column */
+  .home .hero { grid-column: 1; grid-row: 2; }
+  .home .hero-inner { display: flex; flex-direction: column; align-items: stretch; gap: 0; max-width: none; padding: var(--top) var(--pad) 0; }
+  .home .hero-photo { order: -1; margin-bottom: clamp(8px, 1.6vh, 18px); }
+  .home .hero-photo img { width: clamp(92px, 18vh, 210px); border-width: 3px; margin: 0 auto; }
+  .home .hero .kicker { font-size: clamp(9.5px, .74vw, 12px); letter-spacing: .08em; margin-bottom: 4px; line-height: 1.4; }
+  .home .hero .kicker::before { display: none; }
+  .home .hero h1 { font-size: clamp(27px, min(5vh, 2.5vw), 44px); margin-bottom: clamp(5px, 1vh, 12px); }
+  .home .hero .role { font-size: calc(var(--fs) * .92); line-height: 1.4; padding-top: clamp(5px, 1vh, 12px); margin-bottom: clamp(8px, 1.6vh, 18px); }
+  .home .buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+  .home .button { padding: clamp(4px, .85vh, 9px) 4px; font-size: clamp(10px, .76vw, 12.5px); letter-spacing: .05em; text-align: center; white-space: nowrap; }
+
+  .home .panels { display: contents; }
+  .home .panel { min-height: 0; padding: var(--top) var(--pad); font-size: var(--fs); line-height: 1.55; }
+  .home .panel h2 { flex: none; font-size: clamp(20px, 3.3vh, 32px); margin: 0 0 clamp(8px, 1.5vh, 18px); padding-top: clamp(6px, 1.1vh, 13px); }
+  .home #interests { grid-column: 1; grid-row: 3; padding-top: clamp(11px, 2.3vh, 30px); padding-bottom: 8px; background: var(--ink); overflow-y: auto; scrollbar-width: thin; }
+  .home #interests h2 { font-size: clamp(17px, 2.6vh, 24px); color: var(--white); border-top: 1px solid #55514A; }
+  .home .interests .chip { color: #EDE8DE; font-weight: 400; }
+  .home .interests .chip:first-child { background: transparent; color: #EDE8DE; }
+  .home .chips { flex-direction: column; align-items: flex-start; flex-wrap: nowrap; gap: clamp(3px, .75vh, 10px); margin: 0; }
+  .home .interests .chip { font-size: calc(var(--fs) * .97); padding: 0 0 0 14px; line-height: 1.4; border: 0; border-left: 3px solid var(--crimson); border-radius: 0; }
+
+  /* middle and right columns: full height */
+  .home #about { grid-column: 2; grid-row: 2 / 4; overflow-y: auto; scrollbar-width: thin; }   /* scrolls only in a very small window */
+  .home #about p { margin-bottom: .85em; }
+  .home #about p:last-child { margin-bottom: 0; }
+  .home #news { grid-column: 3; grid-row: 2 / 4; display: flex; flex-direction: column; padding-left: 0; }
+  .home .news { flex: 1; min-height: 0; max-height: none; border-top: 0; }
+  .home .news li { grid-template-columns: 4.9em 1fr; gap: 12px; padding: .75em 0; }
+  .home .news li:first-child { padding-top: 0; }
+  .home .news .date { font-size: 1.02em; }
+  .home .news-hint { flex: none; margin: 8px 0 0; font-size: 11.5px; line-height: 1.3; }
 }
