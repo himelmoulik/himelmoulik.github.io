@@ -23,24 +23,23 @@ kicker: Ph.D. Student &middot; Environmental Engineering
 ## About me
 
 Hi! I'm Himel, a second-year Ph.D. student in Environmental Engineering at the **University of
-Connecticut** (**UConn**). I work with Dr. Guiling Wang in the
-[**Hydroclimatology and Biosphere-Atmosphere Interactions Lab**](https://hydroclimatology.uconn.edu/), and I love
-figuring out how our climate works, especially when it goes to extremes.
+Connecticut** (**UConn**), working with Dr. Guiling Wang in the
+[**Hydroclimatology and Biosphere-Atmosphere Interactions Lab**](https://hydroclimatology.uconn.edu/).
 
-What fascinates me most is how closely the land and the sky are connected. Dry soil can make a hot
-day even hotter, and a heatwave can end in a sudden downpour. I want to understand how drought,
-extreme heat and extreme rain are linked, and what a warming climate will do to them. These events
-touch people's homes, food and health, and that is what makes this work matter to me.
+I am interested in drought, extreme heat and extreme precipitation. I want to understand how the
+land and the atmosphere interact to shape these extremes, for example through soil moisture, and how
+they will change in a warming climate. I care about this work because these events affect so many
+people, and understanding them better can help us prepare.
 
-Right now, I am exploring how heatwaves and extreme precipitation occur together across the
+My current research looks at how heatwaves and extreme precipitation occur together across the
 United States, using the high-resolution CONUS404 reanalysis and hourly GHCNh weather station data.
 
-My research journey started with a river. During my B.Sc. in Water Resources Engineering at the
-[**Bangladesh University of Engineering & Technology (BUET)**](https://www.buet.ac.bd/web/#/), I studied how the flow of
-the Brahmaputra River Basin could change under different CMIP6 climate scenarios. Since then, I have
-explored drought, crop pests and the health risks of insecticide use as an
-[**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, and extreme heat and wind drought in major U.S. cities
-with the [**WISER**](https://wiser-iucrc.com/) project at **UConn**'s Eversource Energy Center.
+I started in research during my B.Sc. in Water Resources Engineering at the
+[**Bangladesh University of Engineering & Technology (BUET)**](https://www.buet.ac.bd/web/#/), where I studied the flow
+of the Brahmaputra River Basin under different CMIP6 climate scenarios. At **UConn**, I have also worked
+on drought, crop pests and the health risks of insecticide use as an
+[**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, and on extreme heat and wind drought in major U.S. cities
+with the [**WISER**](https://wiser-iucrc.com/) project.
 
 <div class="cvbox">
   <div>
