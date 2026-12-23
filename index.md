@@ -26,23 +26,25 @@ kicker: Ph.D. Student &middot; Environmental Engineering
 
 Hi! I'm Himel, a second-year Ph.D. student in Environmental Engineering at the **University of
 Connecticut** (**UConn**) in Storrs, and a member of Dr. Guiling Wang's
-[**Hydroclimatology and Biosphere-Atmosphere Interactions Lab**](https://hydroclimatology.uconn.edu/)
-in the School of Civil & Environmental Engineering.
+[**Hydroclimatology and Biosphere-Atmosphere Interactions Lab**](https://hydroclimatology.uconn.edu/).
 
-My research focuses on compound climate extremes: how heatwaves and extreme
+I am interested in hydrological and climate extremes: drought, extreme precipitation and
+extreme heat. I want to understand how land–atmosphere interactions, such as the feedback
+between soil moisture and the air above it, shape these extremes, and how they will change in a
+warming climate. My broader goal is to understand our climate better.
+
+My current research focuses on compound climate extremes: how heatwaves and extreme
 precipitation occur together across the conterminous United States, which I study with
 the high-resolution CONUS404 reanalysis and hourly GHCNh weather station observations.
 
-In Fall 2026, I was a Graduate Research Assistant on the [**WISER**](https://wiser-iucrc.com/) project at **UConn**'s
-Eversource Energy Center, where I studied compound events of extreme heat and wind drought
-in major U.S. cities, and a Graduate Teaching Assistant for Fluid Mechanics (ENVE 3120),
-running the laboratory sessions for 68 undergraduate students. In 2025–2026
-I was an [**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, working in an interdisciplinary team on drought, crop
+In Fall 2026, I studied compound events of extreme heat and wind drought in major U.S. cities
+for the [**WISER**](https://wiser-iucrc.com/) project at **UConn**'s Eversource Energy Center. In 2025–2026, I was an
+[**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, studying drought, crop
 pests and the health risks of insecticide use.
 
 I hold a B.Sc. in Water Resources Engineering from the [**Bangladesh University of
-Engineering & Technology (BUET)**](https://www.buet.ac.bd/web/#/), where I studied how climate change may affect river
-flow in Bangladesh.
+Engineering & Technology (BUET)**](https://www.buet.ac.bd/web/#/), where I assessed the flow of the Brahmaputra
+River Basin under different CMIP6 climate scenarios.
 
 </section>
 
