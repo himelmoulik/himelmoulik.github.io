@@ -5,26 +5,13 @@
     var ul = document.querySelector('.news');
     if (!ul) return;
     var items = ul.children, SHOW = 10;
-    var oneScreen = window.matchMedia('(min-width: 1000px) and (min-height: 560px)');
+    var oneScreen = window.matchMedia('(min-width: 1100px) and (min-height: 590px)');
     function fit() {
       if (oneScreen.matches) { ul.style.maxHeight = ''; return; }
       SHOW = window.innerWidth < 680 ? 5 : 10;   // phones: 5 items, tablets: 10
       if (items.length <= SHOW) { ul.style.maxHeight = 'none'; return; }
       ul.style.maxHeight = (items[SHOW].offsetTop - items[0].offsetTop + 2) + 'px';
     }
-    // Computers: pick the largest text size at which About me and the left panel fit without scrolling
-    var about = document.getElementById('about'), left = document.querySelector('.hero-inner');
-    function size() {
-      var root = document.body.style;
-      if (!oneScreen.matches) { root.removeProperty('--fs'); return; }
-      var most = Math.min(26, Math.max(15, window.innerWidth * 0.0118));
-      for (var fs = most; fs >= 12.5; fs -= 0.25) {
-        root.setProperty('--fs', fs + 'px');
-        if (about.scrollHeight <= about.clientHeight && left.scrollHeight <= left.clientHeight) break;
-      }
-    }
-    size(); window.addEventListener('resize', size); window.addEventListener('load', size);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(size);
     fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
     if (items.length > SHOW) {
       var hint = document.createElement('p');

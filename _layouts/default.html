@@ -1,27 +1,26 @@
 {% include header.html %}
 
-<!-- ===== Cover: name, lab, intro, buttons and photo.
-     The small red label (kicker) comes from the top of index.md ===== -->
-<section class="hero" id="top">
-  <div class="wrap hero-inner">
-    <div class="hero-text">
-      <div class="kicker">{{ page.kicker }}</div>
-      <h1>Himel Moulik</h1>
-      <p class="role">School of Civil &amp; Environmental Engineering, University of Connecticut, Storrs, CT</p>
-      <div class="buttons">
-        <a class="button primary" href="/cv/">View my CV</a>
-        <a class="button" href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
-        <a class="button" href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
-        <a class="button outline" href="mailto:himel.moulik@uconn.edu">Email</a>
-      </div>
-    </div>
-    <div class="hero-photo">
-      <img src="/assets/img/profile.jpg" alt="Photo of Himel Moulik">
-    </div>
+<!-- ===== Black panel on the left: photo, name, research interests, links.
+     The research interests come from the list at the top of index.md ===== -->
+<aside class="side" id="top">
+  <img class="photo" src="/assets/img/profile.jpg" alt="Photo of Himel Moulik">
+  <h1>Himel Moulik</h1>
+  <p class="role"><span>Ph.D. Student</span> <span>Environmental Engineering</span> <span>University of Connecticut</span></p>
+  <div class="interests" id="interests">
+    <h2>Research interests</h2>
+    <ul>
+      {% for item in page.interests %}<li>{{ item }}</li>
+      {% endfor %}
+    </ul>
   </div>
-</section>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
+    <a href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
+    <a href="mailto:himel.moulik@uconn.edu">Email</a>
+  </div>
+</aside>
 
-<main class="wrap content panels">
+<main class="content panels">
 {{ content }}
 </main>
 
