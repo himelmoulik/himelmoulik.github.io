@@ -85,6 +85,7 @@ img { max-width: 100%; }
 /* research interests strip at the top of the page */
 .interests { padding: 6px 0 4px; }
 .interests .chip { border-color: var(--crimson); color: var(--crimson); font-weight: 500; }
+.interests .chip:first-child { background: var(--crimson); color: var(--white); }
 
 /* CV highlight box */
 .cvbox { display: flex; justify-content: space-between; align-items: center; gap: 20px 32px; flex-wrap: wrap;

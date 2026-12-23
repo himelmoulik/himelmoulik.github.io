@@ -9,9 +9,9 @@ kicker: Ph.D. Student &middot; Environmental Engineering
 <section id="interests" class="interests">
   <div class="kicker">Research interests</div>
   <div class="chips">
-    <span class="chip">Compound events</span>
     <span class="chip">Hydrological extremes</span>
     <span class="chip">Land–atmosphere interactions</span>
+    <span class="chip">Compound events</span>
     <span class="chip">Climate change</span>
     <span class="chip">Machine learning</span>
   </div>
