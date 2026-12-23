@@ -1,14 +1,27 @@
-<!-- News box. Computers: it fills its column and scrolls (style.css, ONE-SCREEN HOME PAGE).
-     Phones: 5 items, tablets: 10 items, the rest scroll. -->
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-name">Himel Moulik</div>
+      <div>Ph.D. Student, Environmental Engineering &middot; University of Connecticut, Storrs, CT</div>
+    </div>
+    <div class="footer-links">
+      <a href="/cv/">CV</a>
+      <a href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="mailto:himel.moulik@uconn.edu">Email</a>
+    </div>
+  </div>
+</footer>
+
+<!-- News box: make it exactly as tall as the first 10 news items; the rest scroll -->
 <script>
   (function () {
     var ul = document.querySelector('.news');
     if (!ul) return;
     var items = ul.children, SHOW = 10;
-    var oneScreen = window.matchMedia('(min-width: 1100px) and (min-height: 590px)');
     function fit() {
-      if (oneScreen.matches) { ul.style.maxHeight = ''; return; }
-      SHOW = window.innerWidth < 680 ? 5 : 10;   // phones: 5 items, tablets: 10
+      SHOW = window.innerWidth < 680 ? 5 : 10;   // phones: 5 items, computers: 10
       if (items.length <= SHOW) { ul.style.maxHeight = 'none'; return; }
       ul.style.maxHeight = (items[SHOW].offsetTop - items[0].offsetTop + 2) + 'px';
     }

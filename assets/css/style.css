@@ -69,8 +69,29 @@ img { max-width: 100%; }
 .menu a.cv { color: var(--white); background: var(--crimson); padding: 6px 14px; border-radius: 3px; border: 0; }
 .menu a.cv:hover { background: var(--ink); }
 
+/* ---------- home cover ---------- */
+.hero { background: var(--paper); border-bottom: 1px solid var(--rule); }
+.hero-inner { display: grid; grid-template-columns: 1fr 340px; gap: 64px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+.hero h1 {
+  font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700;
+  font-size: 54px; line-height: 1.08; margin: 0 0 20px; letter-spacing: -.005em;
+}
+.hero .dek { font-size: 20px; line-height: 1.55; color: #3c3c3c; margin: 0 0 28px; max-width: 640px; }
+.hero .role { font-size: 16px; color: var(--grey); line-height: 1.5; margin: 0 0 30px; padding-top: 12px; border-top: 3px solid var(--crimson); width: fit-content; }
+.hero-photo img { border-radius: 50% !important; border: 6px solid var(--white); }
 .button.primary { background: var(--crimson); border-color: var(--crimson); }
 .button.primary:hover { background: var(--ink); border-color: var(--ink); }
+
+/* research interests strip at the top of the page */
+.interests { padding: 6px 0 4px; }
+.interests .chip { border-color: var(--crimson); color: var(--crimson); font-weight: 500; }
+.interests .chip:first-child { background: var(--crimson); color: var(--white); }
+
+/* CV highlight box */
+.cvbox { display: flex; justify-content: space-between; align-items: center; gap: 20px 32px; flex-wrap: wrap;
+  background: var(--paper); border-left: 4px solid var(--crimson); padding: 22px 26px; margin: 30px 0 8px; }
+.cvbox p { margin: 0; color: #333; }
+.cvbox .kicker { margin-bottom: 0; }
 
 /* ---------- CV page ---------- */
 .cvhead { background: var(--paper); border-bottom: 1px solid var(--rule); padding: 34px 0 30px; }
@@ -99,6 +120,7 @@ html { scroll-behavior: smooth; }
 .byline { border-top: 3px solid var(--crimson); width: fit-content; padding-top: 12px; margin-bottom: 24px; }
 .byline strong { font-family: "Roboto Condensed", Arial, sans-serif; font-size: 20px; display: block; }
 .byline span { color: var(--grey); font-size: 15px; }
+.hero-photo img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,.12); display: block; }
 
 .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
 .button {
@@ -138,8 +160,8 @@ html { scroll-behavior: smooth; }
 .content p { margin: 0 0 16px; }
 /* Links inside the text (lab, TERRA, WISER, BUET): look exactly like the text;
    a faint underline appears only when someone points at them */
-.content p a, .news a { color: inherit; text-decoration: none; }
-.content p a:hover, .news a:hover {
+.content > p a, .news a { color: inherit; text-decoration: none; }
+.content > p a:hover, .news a:hover {
   text-decoration: underline; text-decoration-thickness: 1px;
   text-decoration-color: #C9C4BA; text-underline-offset: 3px;
 }
@@ -148,6 +170,8 @@ html { scroll-behavior: smooth; }
 .news a.newslink { color: var(--blue); font-weight: 500; }
 .news a.newslink:hover { text-decoration: underline; text-decoration-color: var(--blue); }
 
+/* Justified text (About me and News), with hyphenation so lines have no big gaps */
+.content > p, .news li > span:last-child { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .content ul, .content ol { padding-left: 22px; margin: 0 0 16px; }
 .content li { margin-bottom: 8px; }
 .content ul li::marker { color: var(--crimson); }
@@ -188,6 +212,10 @@ html { scroll-behavior: smooth; }
 .card h3 { margin: 0 0 6px; font-size: 22px; transition: color .2s; }
 .card p { color: #444; font-size: 15.5px; margin: 0 0 10px; }
 .card .more { font-size: 12.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--crimson); margin-top: auto; }
+
+/* ---------- home: research-interest chips ---------- */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 8px; }
+.chip { border: 1.5px solid var(--ink); border-radius: 30px; padding: 7px 18px; font-weight: 500; font-size: 15.5px; }
 
 /* ---------- home: news list ---------- */
 .news { list-style: none; padding: 0 !important; margin: 0; }
@@ -244,8 +272,17 @@ html { scroll-behavior: smooth; }
 .content th { text-align: left; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--grey); border-bottom: 2px solid var(--ink); padding: 8px 14px 8px 0; }
 .content td { border-bottom: 1px solid var(--rule); padding: 10px 14px 10px 0; vertical-align: top; }
 
+/* ---------- footer ---------- */
+.footer { background: var(--ink); color: #cfcfcf; font-size: 14.5px; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-top: 32px; padding-bottom: 32px; }
+.footer-name { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 20px; color: var(--white); }
+.footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
+.footer-links a { color: var(--white); font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+
 /* ---------- tablets ---------- */
 @media (max-width: 980px) {
+  .hero-inner { grid-template-columns: 1fr 260px; gap: 40px; }
+  .hero h1 { font-size: 44px; }
   .cards { grid-template-columns: 1fr 1fr; }
   .chain, .chain.cool { grid-template-columns: 1fr; }
   .chain .arrow { transform: rotate(90deg); justify-self: center; }
@@ -258,85 +295,27 @@ html { scroll-behavior: smooth; }
   .topbar { position: static; }
   .topbar-inner { padding-top: 12px; padding-bottom: 12px; }
   .menu { gap: 2px 16px; }
+  .hero-inner { grid-template-columns: 1fr; padding-top: 36px; padding-bottom: 40px; gap: 28px; }
+  .hero-photo { order: -1; width: 220px; margin: 0 auto; }
+  .hero h1 { font-size: 40px; }
+  /* phones: everything on the cover centred */
+  .hero-text { text-align: center; }
+  .hero .kicker, .interests .kicker { justify-content: center; text-align: center; }
+  .hero .kicker::before { display: none; }
+  .hero .role { margin-left: auto; margin-right: auto; }
   .buttons { justify-content: center; }
+  .interests { text-align: center; }
+  .chips { justify-content: center; }
   .topbar-inner { justify-content: center; text-align: center; }
   .menu { justify-content: center; }
+  .hero .dek { font-size: 18px; }
   .pagehead { padding: 36px 0 28px; }
   .pagehead h1 { font-size: 36px; }
   .stats { grid-template-columns: 1fr 1fr; }
   .stat:nth-child(3) { border-left: 0; padding-left: 0; }
   .stat:nth-child(n+3) { border-top: 1px solid var(--rule); }
   .cards { grid-template-columns: 1fr; }
+  .news li { grid-template-columns: 1fr; gap: 2px; }
   .content .meta { flex-wrap: wrap; }
   .content h2 { font-size: 26px; }
-}
-
-/* =====================================================================
-   ONE-SCREEN HOME PAGE (Sample 3, asked for by Himel 2026-12-22)
-   Black band on top (photo, name, interests, buttons); below it
-   About me on the left and News on the right.
-   Computers: the page fits the window and only News scrolls.
-   Phones, tablets, small windows: the parts stack and the page scrolls.
-   The same size rule is used in _includes/footer.html.
-   ===================================================================== */
-.band { background: var(--ink); color: var(--white); text-align: center; padding: 34px 24px; }
-.band .photo { width: 190px; height: 190px; border-radius: 50%; border: 6px solid var(--paper); object-fit: cover; display: block; margin: 0 auto; }
-.band h1 { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 40px; line-height: 1.1; margin: 18px 0 8px; }
-.band .role { margin: 0; color: #C9C4BA; font-size: 16px; line-height: 1.5; }
-.band .role span { display: block; }
-.band .interests { margin: 22px 0; }
-.band h2 { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.2; margin: 0 0 6px; }
-.band ul { list-style: none; margin: 0; padding: 0; color: #EDE8DE; font-size: 16px; line-height: 1.7; }
-.band .buttons { justify-content: center; }
-.band .button { background: transparent; border: 1px solid #8A857B; font-weight: 500; text-align: center; white-space: nowrap; }
-.band .button:hover { background: var(--paper); border-color: var(--paper); color: var(--ink) !important; }
-.band .button.primary { background: var(--crimson); border-color: var(--crimson); font-weight: 700; }
-.band .button.primary:hover { background: var(--paper); border-color: var(--paper); }
-
-.panels { padding: 32px 24px 40px; max-width: 880px; margin: 0 auto; }
-.panel h2 { font-size: 28px; margin: 0 0 18px; padding: 0; border: 0; }
-.panel h2::after { content: ""; display: block; width: 44px; height: 3px; background: var(--crimson); margin-top: 9px; }
-.newspanel { margin-top: 34px; }
-.news { border-top: 0; border-bottom: 0; }
-.news li { grid-template-columns: 5.2em 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid #E6E2DA; }
-.news li:first-child { padding-top: 0; }
-.news b { font-weight: 500; display: block; line-height: 1.45; }
-.news .more { display: block; color: var(--grey); font-size: .9em; line-height: 1.45; }
-.news .date { font-size: 1em; line-height: 1.45; }
-
-@media (min-width: 1100px) and (min-height: 590px) {
-  body.home {
-    height: 100vh; height: 100dvh; overflow: hidden; display: flex; flex-direction: column;
-    --side: clamp(40px, 6.25vw, 150px);
-    font-size: clamp(14px, min(2.2vh, 1.1vw), 22px);
-  }
-  .home .topbar { flex: none; position: static; }
-  .home .topbar .wrap { max-width: none; padding: 0 var(--side); }
-  .home .topbar-inner { min-height: clamp(44px, 7.4vh, 64px); }
-
-  .home .band { flex: none; text-align: left; padding: clamp(14px, 3vh, 40px) var(--side); }
-  .home .band-inner { display: flex; align-items: center; gap: clamp(28px, 3vw, 64px); }
-  .home .band .photo { width: clamp(120px, 21.5vh, 250px); height: clamp(120px, 21.5vh, 250px); flex: none; margin: 0; }
-  .home .band .who { flex: 1; }
-  .home .band h1 { font-size: clamp(34px, min(7vh, 3.4vw), 72px); margin: 0 0 clamp(4px, 1vh, 12px); }
-  .home .band .role { font-size: 1em; }
-  .home .band .interests { margin: 0; padding-left: clamp(20px, 2vw, 40px); border-left: 1px solid #55514A; white-space: nowrap; }
-  .home .band h2 { font-size: 1.2em; margin-bottom: .3em; }
-  .home .band ul { font-size: .97em; line-height: 1.6; }
-  .home .band .buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .home .band .button { padding: clamp(7px, 1.3vh, 14px) 14px; font-size: clamp(11px, .8vw, 15px); letter-spacing: .07em; }
-
-  .home .panels { flex: 1; min-height: 0; width: 100%; max-width: none; margin: 0;
-    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: clamp(40px, 4.7vw, 110px);
-    padding: clamp(14px, 3.8vh, 50px) var(--side) clamp(8px, 2vh, 28px); }
-  .home .panel { min-height: 0; margin: 0; }
-  .home .panel h2 { font-size: clamp(22px, 3.9vh, 38px); margin-bottom: clamp(10px, 2.2vh, 24px); }
-  .home .about { overflow-y: auto; scrollbar-width: thin; line-height: 1.55; }
-  .home .about p { margin: 0 0 .7em; }
-  .home .about p:last-child { margin-bottom: 0; }
-  .home .newspanel { display: flex; flex-direction: column; }
-  .home .news { flex: 1; min-height: 0; max-height: none; }
-  .home .news li { padding: .7em 0; }
-  .home .news li:first-child { padding-top: 0; }
-  .home .news-hint { display: none; }          /* the red scroll bar already shows it */
 }

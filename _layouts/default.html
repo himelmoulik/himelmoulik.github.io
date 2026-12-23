@@ -1,31 +1,27 @@
 {% include header.html %}
 
-<!-- ===== Black band at the top: photo, name, research interests, buttons.
-     The research interests come from the list at the top of index.md ===== -->
-<section class="band" id="top">
-  <div class="band-inner">
-    <img class="photo" src="/assets/img/profile.jpg" alt="Photo of Himel Moulik">
-    <div class="who">
+<!-- ===== Cover: name, lab, intro, buttons and photo.
+     The small red label (kicker) comes from the top of index.md ===== -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <div class="kicker">{{ page.kicker }}</div>
       <h1>Himel Moulik</h1>
-      <p class="role"><span>Ph.D. Student, Environmental Engineering</span> <span>University of Connecticut, Storrs, CT</span></p>
+      <p class="role">School of Civil &amp; Environmental Engineering, University of Connecticut, Storrs, CT</p>
+      <div class="buttons">
+        <a class="button primary" href="/cv/">View my CV</a>
+        <a class="button" href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
+        <a class="button" href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
+        <a class="button outline" href="mailto:himel.moulik@uconn.edu">Email</a>
+      </div>
     </div>
-    <div class="interests" id="interests">
-      <h2>Research interests</h2>
-      <ul>
-        {% for item in page.interests %}<li>{{ item }}</li>
-        {% endfor %}
-      </ul>
-    </div>
-    <div class="buttons">
-      <a class="button primary" href="/cv/">View my CV</a>
-      <a class="button" href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
-      <a class="button" href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
-      <a class="button" href="mailto:himel.moulik@uconn.edu">Email</a>
+    <div class="hero-photo">
+      <img src="/assets/img/profile.jpg" alt="Photo of Himel Moulik">
     </div>
   </div>
 </section>
 
-<main class="content panels">
+<main class="wrap narrow content">
 {{ content }}
 </main>
 
