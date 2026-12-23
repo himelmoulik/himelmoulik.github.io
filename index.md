@@ -1,7 +1,7 @@
 ---
 title: Home
 permalink: /
-# ---- Research interests: the list in the black panel on the left ----
+# ---- Research interests: the list in the black band at the top ----
 interests:
   - Compound events
   - Hydrological extremes
@@ -15,27 +15,19 @@ interests:
 
 ## About me
 
-Hi! I'm Himel, a second-year Ph.D. student in Environmental Engineering at the **University of
-Connecticut** (**UConn**) in Storrs, and a member of Dr. Guiling Wang's
-[**Hydroclimatology and Biosphere-Atmosphere Interactions Lab**](https://hydroclimatology.uconn.edu/).
+Hi! I'm Himel, a second-year Ph.D. student at **UConn** and a member of
+Dr. Guiling Wang's [**Hydroclimatology and Biosphere-Atmosphere Interactions Lab**](https://hydroclimatology.uconn.edu/).
 
-I am interested in hydrological and climate extremes: drought, extreme precipitation and
-extreme heat. I want to understand how land–atmosphere interactions, such as the feedback
-between soil moisture and the air above it, shape these extremes, and how they will change in a
-warming climate. My broader goal is to understand our climate better.
+I study drought, extreme precipitation and extreme heat: how land–atmosphere interactions, such as
+soil moisture feedback, shape them, and how they will change in a warming climate. My broader goal is
+to understand our climate better.
 
-My current research focuses on compound climate extremes: how heatwaves and extreme
-precipitation occur together across the conterminous United States, which I study with
-the high-resolution CONUS404 reanalysis and hourly GHCNh weather station observations.
+My current research looks at how heatwaves and extreme precipitation occur together across the
+United States, using CONUS404 and GHCNh data.
 
-In Fall 2026, I studied compound events of extreme heat and wind drought in major U.S. cities
-for the [**WISER**](https://wiser-iucrc.com/) project at **UConn**'s Eversource Energy Center. In 2025–2026, I was an
-[**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, studying drought, crop
-pests and the health risks of insecticide use.
-
-I hold a B.Sc. in Water Resources Engineering from the [**Bangladesh University of
-Engineering & Technology (BUET)**](https://www.buet.ac.bd/web/#/), where I assessed the flow of the Brahmaputra
-River Basin under different CMIP6 climate scenarios.
+I have also studied heat and wind drought in U.S. cities for [**WISER**](https://wiser-iucrc.com/), drought and crop pests as an
+[**NSF Team TERRA**](https://terra.biorisk.uconn.edu/) Fellow, and the flow of the Brahmaputra River Basin under CMIP6
+scenarios at [**BUET**](https://www.buet.ac.bd/web/#/).
 
 </section>
 
@@ -44,12 +36,12 @@ River Basin under different CMIP6 climate scenarios.
 <section id="news" class="panel newspanel">
   <h2>News</h2>
 <ul class="news" tabindex="0" aria-label="News, scroll for earlier items">
-  <li><span class="date">Dec 2026</span><div><b>Presented an oral talk at the AGU Annual Meeting 2026</b><span class="more">Compound heatwave–extreme precipitation events across the conterminous United States (H23E-03)</span></div></li>
+  <li><span class="date">Dec 2026</span><div><b>Presented an oral talk at the AGU Annual Meeting 2026</b><span class="more">Compound heatwave–extreme precipitation events (H23E-03)</span></div></li>
   <li><span class="date">Dec 2026</span><div><b>Co-authored a poster at the AGU Annual Meeting 2026</b><span class="more">Standalone and heatwave-compounded wind droughts (A33H-09)</span></div></li>
-  <li><span class="date">Sep 2026</span><div><b>Co-authored a paper in the <em>International Journal of Climatology</em></b><span class="more">Deep learning for future streamflow and flood risk in the Brahmaputra River Basin</span></div></li>
-  <li><span class="date">Aug 2026</span><div><b>Joined the <a href="https://wiser-iucrc.com/">WISER</a> project as a Graduate Research Assistant</b><span class="more">Eversource Energy Center, UConn; also began teaching Fluid Mechanics (ENVE 3120)</span></div></li>
+  <li><span class="date">Sep 2026</span><div><b>Co-authored a paper in the <em>International Journal of Climatology</em></b><span class="more">Deep learning for Brahmaputra streamflow and flood risk</span></div></li>
+  <li><span class="date">Aug 2026</span><div><b>Joined the <a href="https://wiser-iucrc.com/">WISER</a> project as a Graduate Research Assistant</b><span class="more">Eversource Energy Center; also began teaching Fluid Mechanics</span></div></li>
   <li><span class="date">May 2026</span><div><b>Completed the <a href="https://terra.biorisk.uconn.edu/">NSF Team TERRA</a> training</b></div></li>
-  <li><span class="date">Feb 2026</span><div><b>Co-authored a paper in the <em>Journal of Water and Climate Change</em></b><span class="more">Streamflow and extreme flow projections in the Brahmaputra basin using machine learning</span></div></li>
+  <li><span class="date">Feb 2026</span><div><b>Co-authored a paper in the <em>Journal of Water and Climate Change</em></b><span class="more">Machine learning projections of Brahmaputra streamflow</span></div></li>
   <li><span class="date">Dec 2025</span><div><b>Co-authored a presentation at the AGU Annual Meeting 2025</b><span class="more">Flood susceptibility in the Chittagong Hill Tracts, Bangladesh</span></div></li>
   <li><span class="date">Nov 2025</span><div><b>Published an opinion article in The Connecticut Mirror (CT Mirror)</b><span class="more"><a class="newslink" href="https://ctmirror.org/2025/11/19/how-do-we-keep-the-lights-on-in-a-changing-climate/" target="_blank" rel="noopener">How do we keep the lights on in a changing climate?</a></span></div></li>
   <li><span class="date">Aug 2025</span><div><b>Began a Ph.D. at the University of Connecticut as an <a href="https://terra.biorisk.uconn.edu/">NSF Team TERRA</a> Fellow</b><span class="more">Joined Dr. Guiling Wang's <a href="https://hydroclimatology.uconn.edu/">Hydroclimatology and Biosphere-Atmosphere Interactions Lab</a></span></div></li>

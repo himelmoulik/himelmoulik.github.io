@@ -1,24 +1,29 @@
 {% include header.html %}
 
-<!-- ===== Black panel on the left: photo, name, research interests, links.
+<!-- ===== Black band at the top: photo, name, research interests, buttons.
      The research interests come from the list at the top of index.md ===== -->
-<aside class="side" id="top">
-  <img class="photo" src="/assets/img/profile.jpg" alt="Photo of Himel Moulik">
-  <h1>Himel Moulik</h1>
-  <p class="role"><span>Ph.D. Student</span> <span>Environmental Engineering</span> <span>University of Connecticut</span></p>
-  <div class="interests" id="interests">
-    <h2>Research interests</h2>
-    <ul>
-      {% for item in page.interests %}<li>{{ item }}</li>
-      {% endfor %}
-    </ul>
+<section class="band" id="top">
+  <div class="band-inner">
+    <img class="photo" src="/assets/img/profile.jpg" alt="Photo of Himel Moulik">
+    <div class="who">
+      <h1>Himel Moulik</h1>
+      <p class="role"><span>Ph.D. Student, Environmental Engineering</span> <span>University of Connecticut, Storrs, CT</span></p>
+    </div>
+    <div class="interests" id="interests">
+      <h2>Research interests</h2>
+      <ul>
+        {% for item in page.interests %}<li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="buttons">
+      <a class="button primary" href="/cv/">View my CV</a>
+      <a class="button" href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
+      <a class="button" href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
+      <a class="button" href="mailto:himel.moulik@uconn.edu">Email</a>
+    </div>
   </div>
-  <div class="links">
-    <a href="https://www.linkedin.com/in/himelmoulik/">LinkedIn</a>
-    <a href="https://scholar.google.com/citations?user=kpn4q3MAAAAJ&amp;hl=en">Google Scholar</a>
-    <a href="mailto:himel.moulik@uconn.edu">Email</a>
-  </div>
-</aside>
+</section>
 
 <main class="content panels">
 {{ content }}

@@ -272,23 +272,26 @@ html { scroll-behavior: smooth; }
 }
 
 /* =====================================================================
-   ONE-SCREEN HOME PAGE (Sample 2, chosen by Himel 2026-12-22)
-   Black panel on the left | About me on top, News below it.
+   ONE-SCREEN HOME PAGE (Sample 3, asked for by Himel 2026-12-22)
+   Black band on top (photo, name, interests, buttons); below it
+   About me on the left and News on the right.
    Computers: the page fits the window and only News scrolls.
    Phones, tablets, small windows: the parts stack and the page scrolls.
    The same size rule is used in _includes/footer.html.
    ===================================================================== */
-.side { background: var(--ink); color: var(--white); text-align: center; padding: 36px 24px; }
-.side .photo { width: 190px; height: 190px; border-radius: 50%; border: 6px solid var(--paper); object-fit: cover; display: block; margin: 0 auto; }
-.side h1 { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 38px; line-height: 1.1; margin: 18px 0 8px; }
-.side .role { margin: 0; color: #C9C4BA; font-size: 16px; line-height: 1.5; }
-.side .role span { display: block; white-space: nowrap; }
-.side .interests::before { content: ""; display: block; width: 44px; height: 3px; background: var(--crimson); margin: 20px auto 16px; }
-.side h2 { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 21px; line-height: 1.2; margin: 0 0 8px; }
-.side ul { list-style: none; margin: 0; padding: 0; color: #EDE8DE; font-size: 16px; line-height: 1.75; }
-.side .links { margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; }
-.side .links a { color: var(--white); font-size: 14.5px; font-weight: 500; border-bottom: 1px solid #8A857B; }
-.side .links a:hover { text-decoration: none; border-bottom-color: var(--white); }
+.band { background: var(--ink); color: var(--white); text-align: center; padding: 34px 24px; }
+.band .photo { width: 190px; height: 190px; border-radius: 50%; border: 6px solid var(--paper); object-fit: cover; display: block; margin: 0 auto; }
+.band h1 { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 40px; line-height: 1.1; margin: 18px 0 8px; }
+.band .role { margin: 0; color: #C9C4BA; font-size: 16px; line-height: 1.5; }
+.band .role span { display: block; }
+.band .interests { margin: 22px 0; }
+.band h2 { font-family: "Roboto Condensed", Arial, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.2; margin: 0 0 6px; }
+.band ul { list-style: none; margin: 0; padding: 0; color: #EDE8DE; font-size: 16px; line-height: 1.7; }
+.band .buttons { justify-content: center; }
+.band .button { background: transparent; border: 1px solid #8A857B; font-weight: 500; text-align: center; white-space: nowrap; }
+.band .button:hover { background: var(--paper); border-color: var(--paper); color: var(--ink) !important; }
+.band .button.primary { background: var(--crimson); border-color: var(--crimson); font-weight: 700; }
+.band .button.primary:hover { background: var(--paper); border-color: var(--paper); }
 
 .panels { padding: 32px 24px 40px; max-width: 880px; margin: 0 auto; }
 .panel h2 { font-size: 28px; margin: 0 0 18px; padding: 0; border: 0; }
@@ -303,36 +306,37 @@ html { scroll-behavior: smooth; }
 
 @media (min-width: 1100px) and (min-height: 590px) {
   body.home {
-    height: 100vh; height: 100dvh; overflow: hidden;
-    display: grid; grid-template-columns: clamp(270px, 21.5vw, 430px) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr);
-    --fs: clamp(14px, min(2.12vh, 1.08vw), 21px);
-    --gap: clamp(16px, 3.7vh, 44px);
-    font-size: var(--fs);
+    height: 100vh; height: 100dvh; overflow: hidden; display: flex; flex-direction: column;
+    --side: clamp(40px, 6.25vw, 150px);
+    font-size: clamp(14px, min(2.2vh, 1.1vw), 22px);
   }
-  .home .topbar { grid-column: 1 / -1; position: static; }
-  .home .topbar .wrap { max-width: none; padding: 0 clamp(24px, 3vw, 60px); }
-  .home .topbar-inner { min-height: clamp(44px, 7vh, 62px); }
+  .home .topbar { flex: none; position: static; }
+  .home .topbar .wrap { max-width: none; padding: 0 var(--side); }
+  .home .topbar-inner { min-height: clamp(44px, 7.4vh, 64px); }
 
-  .home .side { display: flex; flex-direction: column; min-height: 0; padding: var(--gap) 20px clamp(14px, 3vh, 34px); }
-  .home .side .photo { width: clamp(118px, 24vh, 240px); height: clamp(118px, 24vh, 240px); flex: none; }
-  .home .side h1 { font-size: clamp(27px, 4.9vh, 48px); margin: clamp(9px, 2.2vh, 24px) 0 clamp(4px, .8vh, 9px); }
-  .home .side .role { font-size: .95em; line-height: 1.45; }
-  .home .side .interests::before { margin: clamp(10px, 2.3vh, 26px) auto clamp(8px, 1.8vh, 20px); }
-  .home .side h2 { font-size: 1.25em; margin-bottom: .35em; }
-  .home .side ul { font-size: .97em; line-height: 1.65; }
-  .home .side .links { margin-top: auto; padding-top: 10px; }
-  .home .side .links a { font-size: .88em; }
+  .home .band { flex: none; text-align: left; padding: clamp(14px, 3vh, 40px) var(--side); }
+  .home .band-inner { display: flex; align-items: center; gap: clamp(28px, 3vw, 64px); }
+  .home .band .photo { width: clamp(120px, 21.5vh, 250px); height: clamp(120px, 21.5vh, 250px); flex: none; margin: 0; }
+  .home .band .who { flex: 1; }
+  .home .band h1 { font-size: clamp(34px, min(7vh, 3.4vw), 72px); margin: 0 0 clamp(4px, 1vh, 12px); }
+  .home .band .role { font-size: 1em; }
+  .home .band .interests { margin: 0; padding-left: clamp(20px, 2vw, 40px); border-left: 1px solid #55514A; white-space: nowrap; }
+  .home .band h2 { font-size: 1.2em; margin-bottom: .3em; }
+  .home .band ul { font-size: .97em; line-height: 1.6; }
+  .home .band .buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .home .band .button { padding: clamp(7px, 1.3vh, 14px) 14px; font-size: clamp(11px, .8vw, 15px); letter-spacing: .07em; }
 
-  .home .panels { max-width: none; width: 100%; margin: 0; min-height: 0; display: flex; flex-direction: column;
-    padding: var(--gap) clamp(36px, 4.6vw, 96px) clamp(8px, 1.8vh, 24px) clamp(32px, 4.2vw, 88px); }
-  .home .panel h2 { font-size: clamp(21px, 3.7vh, 34px); margin-bottom: clamp(7px, 1.6vh, 18px); }
-  .home .panel h2::after { margin-top: clamp(5px, 1vh, 10px); }
-  .home .about { flex: none; line-height: 1.5; }
-  .home .about p { margin: 0 0 .65em; }
+  .home .panels { flex: 1; min-height: 0; width: 100%; max-width: none; margin: 0;
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: clamp(40px, 4.7vw, 110px);
+    padding: clamp(14px, 3.8vh, 50px) var(--side) clamp(8px, 2vh, 28px); }
+  .home .panel { min-height: 0; margin: 0; }
+  .home .panel h2 { font-size: clamp(22px, 3.9vh, 38px); margin-bottom: clamp(10px, 2.2vh, 24px); }
+  .home .about { overflow-y: auto; scrollbar-width: thin; line-height: 1.55; }
+  .home .about p { margin: 0 0 .7em; }
   .home .about p:last-child { margin-bottom: 0; }
-  .home .newspanel { flex: 1; min-height: 0; margin-top: clamp(12px, 2.5vh, 32px); display: flex; flex-direction: column; }
+  .home .newspanel { display: flex; flex-direction: column; }
   .home .news { flex: 1; min-height: 0; max-height: none; }
-  .home .news li { padding: .6em 0; }
+  .home .news li { padding: .7em 0; }
   .home .news li:first-child { padding-top: 0; }
   .home .news-hint { display: none; }          /* the red scroll bar already shows it */
 }
